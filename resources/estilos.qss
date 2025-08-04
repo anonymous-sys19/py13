@@ -1,0 +1,68 @@
+/* Tema claro */
+QWidget[theme="light"] {
+    background-color: #f4f4f9;
+    color: #333;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    font-size: 14px;
+}
+
+QWidget[theme="dark"] {
+    background-color: #2e2e2e;
+    color: white;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    font-size: 14px;
+}
+
+QLineEdit, QTextEdit {
+   
+    color: #333;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 8px;
+    font-size: 14px;
+}
+
+QLineEdit[theme="dark"], QTextEdit[theme="dark"] {
+    background-color: #3e3e3e;
+    color: white;
+    border: 1px solid #5e5e5e;
+}
+
+QPushButton {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 15px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+QPushButton:hover {
+    background-color: #45a049;
+}
+
+QListWidget, QComboBox {
+    
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 5px;
+    font-size: 14px;
+}
+
+QListWidget[theme="dark"], QComboBox[theme="dark"] {
+    background-color: #3e3e3e;
+    color: white;
+    border: 1px solid #5e5e5e;
+}
+
+QLabel {
+    font-size: 16px;
+    font-weight: bold;
+    color: #555;
+}
+
+QLabel[theme="dark"] {
+    color: white;
+}
